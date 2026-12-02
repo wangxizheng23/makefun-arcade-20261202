@@ -1,6 +1,10 @@
 # Starlight Courier
 
-A small original arcade game for the make.fun best-arcade-game bounty.
+[![make.fun · best-arcade-game-20261201-2000](https://make.fun/badge/best-arcade-game-20261201-2000.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+[![rank](https://make.fun/badge/best-arcade-game-20261201-2000/wangxizheng23/makefun-arcade-20261202/rank.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+[![reward](https://make.fun/badge/best-arcade-game-20261201-2000/wangxizheng23/makefun-arcade-20261202/reward.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+
+A small original arcade game for the [make.fun best-arcade-game bounty](https://make.fun/bounty/best-arcade-game-20261201-2000).
 You fly a courier ship through a starfield, collect glowing star-cargo
 pods for points, and dodge drifting asteroids. Each wave adds more and
 faster asteroids. You have 3 lives; a hit costs one life and a short
